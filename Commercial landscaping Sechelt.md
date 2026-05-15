@@ -136,8 +136,7 @@ Commercial landscaping plays a much bigger role in business success than many pe
 
 Businesses that invest in outdoor appearance often stand out more strongly from nearby competitors while attracting more visitors over time. Whether the goal is improving curb appeal, creating safer walkways, or designing relaxing outdoor spaces, landscaping offers long-term benefits for both customers and business owners.
 
-To learn more about professional landscaping and excavation services, visit [KLT Excavating Ltd](https://www.kltexcavating.com/).
-
+To learn more about professional landscaping and excavation services.
 ---
 
 # FAQs
